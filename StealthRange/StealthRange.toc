@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: StealthRange
+## Notes: Green-to-red nameplate light showing when to stealth (rogue/druid)
+## Version: 0.4
+## SavedVariables: StealthRangeDB
+StealthRange.lua
